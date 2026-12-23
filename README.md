@@ -5,9 +5,7 @@
 <p align="center">
   <a href="assets/Hardik_CV.pdf"><img src="assets/buttons/download-cv.svg" alt="Download AI and Engineering CV (PDF)" width="270" /></a>
   <a href="assets/Hardik_CV_DA.pdf"><img src="assets/buttons/data-analytics-cv.svg" alt="Download Data Analytics CV (PDF)" width="270" /></a>
-  <!-- Portfolio button: replace PORTFOLIO_URL with your portfolio address, then remove the comment markers around this line.
-  <a href="PORTFOLIO_URL"><img src="assets/buttons/portfolio.svg" alt="View portfolio" width="270" /></a>
-  -->
+  <a href="https://har-dik25.github.io/PortFolio/"><img src="assets/buttons/portfolio.svg" alt="View portfolio" width="270" /></a>
 </p>
 
 <p align="center">
